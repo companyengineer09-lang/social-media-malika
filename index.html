@@ -5,7 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>حساباتي الرسمية</title>
+<!-- غيّر اسم المحل هنا في عنوان الصفحة -->
+<title>Malika Brand- حساباتنا الرسمية</title>
 
 <!-- Font Awesome Icons -->
 <link rel="stylesheet"
@@ -29,6 +30,13 @@ body {
 h1 {
     font-size: 28px;
     margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.store-name {
+    color: #38bdf8;
+    display: block;
+    font-size: 30px;
 }
 
 h2 {
@@ -37,7 +45,7 @@ h2 {
     margin-bottom: 20px;
 }
 
-a {
+.social-btn {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -53,12 +61,12 @@ a {
     transition: 0.3s;
 }
 
-a:hover {
+.social-btn:hover {
     transform: scale(1.04);
     background: #e5e7eb;
 }
 
-a i {
+.social-btn i {
     font-size: 23px;
 }
 
@@ -66,18 +74,63 @@ a i {
 
 .facebook i { color: #1877F2; }
 .tiktok i { color: #000000; }
+
 .whatsapp i { color: #25D366; }
 
-/* Payment Colors */
-
-.vodafone i { color: #E60000; }
-.etisalat i { color: #00A859; }
-.instapay i { color: #6B36A8; }
 
 .footer {
     margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #1f2937;
     font-size: 13px;
     color: #aaa;
+}
+
+.company-credit {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #e5e7eb;
+    font-weight: bold;
+}
+
+.company-contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 10px;
+    direction: ltr;
+}
+
+.company-contact a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #1f2937;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.company-contact a:hover {
+    transform: scale(1.1);
+}
+
+.company-contact a.wa-icon {
+    color: #25D366;
+}
+
+.company-contact a.phone-icon {
+    color: #38bdf8;
+}
+
+.company-number {
+    font-size: 15px;
+    color: #cbd5e1;
+    letter-spacing: 0.5px;
 }
 
 </style>
@@ -87,46 +140,54 @@ a i {
 
 <div class="container">
 
-<h1>أهلاً بيك 👋</h1>
+<!-- ==================== رسالة الترحيب ==================== -->
+<h1>
+    أهلاً بيك في
+    <span class="store-name">اMalika Brand</span>
+    👋
+</h1>
+<!-- ======================================================= -->
 
 <h2>حساباتنا على مواقع التواصل</h2>
 
-<a class="facebook" href="https://www.facebook.com/share/1E8BtBgNNd/?mibextid=wwXIfr" target="_blank">
+<a class="social-btn facebook" href="http://www.facebook.com/share/1E8BtBgNNd/?mibextid=wwXIfr" target="_blank">
 <i class="fa-brands fa-facebook"></i>
 Facebook
 </a>
 
-<a class="tiktok" href="https://www.tiktok.com/@malika.brand1?_r=1&_t=ZS-9AuwtJZm8r2" target="_blank">
+<a class="social-btn tiktok" href="http://www.tiktok.com/@malika.brand1?_r=1&_t=ZS-9AuwtJZm8r2" target="_blank">
 <i class="fa-brands fa-tiktok"></i>
 TikTok
 </a>
-<a class="whatsapp" href="https://wa.me/message/ENOHGZTPESY5F1" target="_blank">
+
+
+
+<a class="social-btn whatsapp" href="https://wa.me/201128061500" target="_blank">
 <i class="fa-brands fa-whatsapp"></i>
 WhatsApp
 </a>
 
 
 
-<h2>وسائل الدفع الإلكتروني 💳</h2>
 
-<a class="vodafone" href="tel:01000000000">
-<i class="fa-solid fa-wallet"></i>
-Vodafone Cash
-</a>
-
-<a class="etisalat" href="tel:01100000000">
-<i class="fa-solid fa-wallet"></i>
-Etisalat Cash
-</a>
-
-<a class="instapay" href="INSTAPAY_LINK" target="_blank">
-<i class="fa-solid fa-money-bill-transfer"></i>
-InstaPay
-</a>
 
 
 <div class="footer">
-جميع الحقوق محفوظة ©
+    <div>جميع الحقوق محفوظة ©</div>
+    
+    <div class="company-credit">
+        تصميم وتنفيذ: شركة المهندس لتكويد وطباعة الباركود
+    </div>
+    
+    <div class="company-contact">
+        <a class="wa-icon" href="https://wa.me/201069146385" target="_blank" title="تواصل واتساب">
+            <i class="fa-brands fa-whatsapp"></i>
+        </a>
+        <a class="phone-icon" href="tel:01069146385" title="اتصال هاتفي">
+            <i class="fa-solid fa-phone"></i>
+        </a>
+        <span class="company-number">01069146385</span>
+    </div>
 </div>
 
 </div>
