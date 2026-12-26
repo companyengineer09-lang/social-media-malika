@@ -1,287 +1,310 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html><html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title> Malika Brand- حساباتنا الرسمية</title>
 
-    <title> Malika Brand - حساباتنا الرسمية</title>
+<!-- الخطوط والأيقونات -->
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    <!-- الخطوط والأيقونات -->
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+    * {
+        box-sizing: border-box;
+    }
 
-    <style>
-        * {
-            box-sizing: border-box;
-        }
+    body {
+        margin: 0;
+        padding: 30px 15px;
+        min-height: 100vh;
+        font-family: 'Cairo', sans-serif;
+        color: #fff;
+        text-align: center;
+        background-color: #101827;
+        position: relative;
+        isolation: isolate;
+    }
 
+    /* صورة الخلفية */
+    body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url('background.jpg');
+        background-position: center center;
+        background-size: cover;
+        background-repeat: no-repeat;
+        z-index: -2;
+    }
+
+    /* طبقة التعتيم */
+    body::after {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.28);
+        z-index: -1;
+    }
+
+    .container {
+        max-width: 420px;
+        margin: auto;
+        position: relative;
+        z-index: 1;
+    }
+
+    h1 {
+        font-size: 29px;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 5px;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+    }
+
+    .store-name {
+        color: #fff;
+        font-size: 30px;
+        font-weight: 800;
+        margin: 10px 0 25px;
+        text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+    }
+
+    h2 {
+        color: #fff;
+        font-size: 19px;
+        font-weight: 700;
+        margin: 25px 0 15px;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.8);
+    }
+
+    /* الأزرار الزجاجية */
+    .social-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+
+        width: 100%;
+        padding: 13px 18px;
+        margin: 12px 0;
+
+        background: rgba(0, 0, 0, 0.38);
+        color: #fff;
+        text-decoration: none;
+
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 14px;
+
+        font-size: 16px;
+        font-weight: 600;
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+
+        box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+        transition: all 0.3s ease;
+    }
+
+    .social-btn:hover {
+        background: rgba(255, 255, 255, 0.18);
+        border-color: rgba(255,255,255,0.7);
+        transform: translateY(-3px);
+    }
+
+    .social-btn i {
+        font-size: 21px;
+    }
+
+    /* ألوان الأيقونات */
+    .fa-facebook { color: #1877F2; }
+    .fa-tiktok { color: #fff; }
+    .fa-instagram { color: #E4405F; }
+    .fa-whatsapp { color: #25D366; }
+    .fa-youtube { color: #FF0000; }
+
+    /* زر رقم المحفظة */
+    .wallet-number {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+        cursor: pointer;
+        font-family: 'Cairo', sans-serif;
+    }
+
+    .wallet-number .number {
+        font-size: 20px;
+        font-weight: 800;
+        direction: ltr;
+    }
+
+    .wallet-number .copy-text {
+        font-size: 12px;
+        font-weight: 500;
+        color: rgba(255,255,255,0.8);
+    }
+
+    /* بيانات الشركة */
+    footer {
+        margin-top: 35px;
+        padding: 20px 10px;
+        color: #fff;
+        font-size: 13px;
+        line-height: 2;
+        text-shadow: 0 2px 8px rgba(0,0,0,0.9);
+    }
+
+    .company-credit {
+        font-weight: 700;
+        font-size: 15px;
+    }
+
+    .company-number {
+        color: #fff;
+        font-weight: 700;
+        text-decoration: none;
+    }
+
+    /* إعدادات الموبايل */
+    @media (max-width: 480px) {
         body {
-            margin: 0;
-            padding: 30px 15px;
-            min-height: 100vh;
-            font-family: 'Cairo', sans-serif;
-            color: #fff;
-            text-align: center;
-            background-color: #101827;
-            position: relative;
-            isolation: isolate;
+            padding: 25px 15px;
         }
 
-        /* صورة الخلفية: ثابتة ولا تتكرر */
-        body::before {
-            content: "";
-            position: fixed;
-            inset: 0;
-            background-image: url('background.jpg');
-            background-position: center center;
-            background-size: cover;
-            background-repeat: no-repeat;
-            z-index: -2;
-        }
+        h1 { font-size: 26px; }
 
-        /* طبقة التعتيم */
-        body::after {
-            content: "";
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.28);
-            z-index: -1;
-        }
+        .store-name { font-size: 28px; }
 
-        .container {
-            max-width: 420px;
-            margin: auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        /* عنوان الترحيب */
-        h1 {
-            font-size: 29px;
-            font-weight: 800;
-            color: #fff;
-            margin-bottom: 5px;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-        }
-
-        /* اسم المحل */
-        .store-name {
-            color: #fff;
-            font-size: 30px;
-            font-weight: 800;
-            margin: 10px 0 25px;
-            text-shadow: 0 2px 10px rgba(0,0,0,0.8);
-        }
-
-        h2 {
-            color: #fff;
-            font-size: 19px;
-            font-weight: 700;
-            margin: 25px 0 15px;
-            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
-        }
-
-        /* الأزرار الزجاجية */
         .social-btn {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 12px;
-
-            width: 100%;
-            padding: 13px 18px;
-            margin: 12px 0;
-
-            background: rgba(0, 0, 0, 0.38);
-            color: #fff;
-            text-decoration: none;
-
-            border: 1px solid rgba(255, 255, 255, 0.35);
-            border-radius: 14px;
-
-            font-size: 16px;
-            font-weight: 600;
-
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-
-            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-
-            transition: all 0.3s ease;
-        }
-
-        .social-btn:hover {
-            background: rgba(255, 255, 255, 0.18);
-            border-color: rgba(255,255,255,0.7);
-            transform: translateY(-3px);
-        }
-
-        .social-btn i {
-            font-size: 21px;
-        }
-
-        /* ألوان الأيقونات */
-        .fa-facebook {
-            color: #1877F2;
-        }
-
-        .fa-tiktok {
-            color: #fff;
-        }
-
-        .fa-instagram {
-            color: #E4405F;
-        }
-
-        .fa-whatsapp {
-            color: #25D366;
-        }
-
-        .fa-youtube {
-            color: #FF0000;
-        }
-
-        .fa-money-bill-wave {
-            color: #25D366;
-        }
-
-        .fa-wallet {
-            color: #00AEEF;
-        }
-
-        /* بيانات الشركة */
-        footer {
-            margin-top: 35px;
-            padding: 20px 10px;
-
-            color: #fff;
-            font-size: 13px;
-            line-height: 2;
-
-            text-shadow: 0 2px 8px rgba(0,0,0,0.9);
-        }
-
-        .company-credit {
-            font-weight: 700;
             font-size: 15px;
+            padding: 12px;
         }
 
-        .company-number {
-            color: #fff;
-            font-weight: 700;
-            text-decoration: none;
+        body::before {
+            background-size: cover;
+            background-position: center center;
+            background-repeat: no-repeat;
         }
+    }
+</style>
 
-        /* إعدادات الموبايل */
-        @media (max-width: 480px) {
-            body {
-                padding: 25px 15px;
-            }
+</head><body><div class="container">
 
-            h1 {
-                font-size: 26px;
-            }
+    <h1>أهلاً بيك في👋</h1>
 
-            .store-name {
-                font-size: 28px;
-            }
+    <div class="store-name">
+        Malika Brand
+    </div>
 
-            .social-btn {
-                font-size: 15px;
-                padding: 12px;
-            }
+    <h2>تابعنا على حساباتنا الرسمية</h2>
 
-            /* الخلفية تظهر مرة واحدة فقط */
-            body::before {
-                background-size: cover;
-                background-position: center center;
-                background-repeat: no-repeat;
-            }
-        }
-    </style>
-</head>
+    <!-- وسائل التواصل الاجتماعي -->
 
-<body>
+    <a href="http://www.facebook.com/share/1E8BtBgNNd/?mibextid=wwXIfr" class="social-btn">
+        <i class="fa-brands fa-facebook"></i>
+        Facebook
+    </a>
 
-    <div class="container">
+    <a href="http://www.tiktok.com/@malika.brand1?_r=1&_t=ZS-9AuwtJZm8r2" class="social-btn">
+        <i class="fa-brands fa-tiktok"></i>
+        TikTok
+    </a>
 
-        <h1>
-            أهلاً بيك في👋
-        </h1>
+    
 
-        <div class="store-name">
-            Malika Brand
+    <a href="https://wa.me/201128061500" class="social-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+        WhatsApp
+    </a>
+
+    
+
+    <!-- وسائل الدفع -->
+
+    <h2>وسائل الدفع الإلكتروني</h2>
+
+    <button type="button" class="social-btn wallet-number" onclick="copyWallet()">
+
+        <span class="number">01128061500</span>
+
+        <span class="copy-text" id="copy-status">
+            اضغط هنا لنسخ رقم المحفظة
+        </span>
+
+    </button>
+
+    <!-- بيانات الشركة -->
+
+    <footer>
+
+        <div class="company-credit">
+            تصميم وتنفيذ شركة المهندس لتكويد وطباعة الباركود
         </div>
 
-        <h2>تابعنا على حساباتنا الرسمية</h2>
+        <div>
+            للتواصل والاستفسار:
+            <a href="tel:01069146385" class="company-number">
+                01069146385
+            </a>
+        </div>
 
-        <!-- وسائل التواصل الاجتماعي -->
+        <div>
+            <a href="https://wa.me/201069146385"
+               class="company-number">
+                <i class="fa-brands fa-whatsapp"></i>
+                تواصل معنا عبر واتساب
+            </a>
+        </div>
 
-        <a href="http://www.facebook.com/share/1E8BtBgNNd/?mibextid=wwXIfr" class="social-btn">
-            <i class="fa-brands fa-facebook"></i>
-            Facebook
-        </a>
+    </footer>
 
-        <a href="http://www.tiktok.com/@malika.brand1?_r=1&_t=ZS-9AuwtJZm8r2" class="social-btn">
-            <i class="fa-brands fa-tiktok"></i>
-            TikTok
-        </a>
+</div>
 
-        
-        <a href="https://wa.me/201128061500" class="social-btn">
-            <i class="fa-brands fa-whatsapp"></i>
-            WhatsApp
-        </a>
+<script>
+    function copyWallet() {
+        const number = "01128061500";
+        const status = document.getElementById("copy-status");
 
-       
+        function success() {
+            status.innerText = "تم نسخ رقم المحفظة بنجاح ✓";
 
-        <!-- وسائل الدفع -->
+            setTimeout(() => {
+                status.innerText = "اضغط هنا لنسخ رقم المحفظة";
+            }, 2500);
+        }
 
-        <h2>وسائل الدفع الإلكتروني</h2>
+        if (navigator.clipboard && window.isSecureContext) {
+            navigator.clipboard.writeText(number)
+                .then(success)
+                .catch(() => fallbackCopy(number, status, success));
+        } else {
+            fallbackCopy(number, status, success);
+        }
+    }
 
-        <a href="tel:01000000000" class="social-btn">
-            <i class="fa-solid fa-money-bill-wave"></i>
-            Vodafone Cash
-        </a>
+    function fallbackCopy(number, status, success) {
+        const input = document.createElement("textarea");
+        input.value = number;
+        input.style.position = "fixed";
+        input.style.opacity = "0";
 
-        <a href="tel:01100000000" class="social-btn">
-            <i class="fa-solid fa-money-bill-wave"></i>
-            Etisalat Cash
-        </a>
+        document.body.appendChild(input);
+        input.select();
 
-        <a href="INSTAPAY_LINK" class="social-btn">
-            <i class="fa-solid fa-wallet"></i>
-            InstaPay
-        </a>
+        try {
+            if (document.execCommand("copy")) {
+                success();
+            } else {
+                status.innerText = "تعذر النسخ، حاول مرة أخرى";
+            }
+        } catch (e) {
+            status.innerText = "تعذر النسخ، حاول مرة أخرى";
+        }
 
-        <!-- بيانات الشركة -->
-
-        <footer>
-
-            <div class="company-credit">
-                تصميم وتنفيذ شركة المهندس لتكويد وطباعة الباركود
-            </div>
-
-            <div>
-                للتواصل والاستفسار:
-                <a href="tel:01069146385" class="company-number">
-                    01069146385
-                </a>
-            </div>
-
-            <div>
-                <a href="https://wa.me/201069146385"
-                   class="company-number">
-                    <i class="fa-brands fa-whatsapp"></i>
-                    تواصل معنا عبر واتساب
-                </a>
-            </div>
-
-        </footer>
-
-    </div>
+        document.body.removeChild(input);
+    }
+</script>
 
 </body>
 </html>
